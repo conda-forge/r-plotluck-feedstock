@@ -3,7 +3,7 @@
 
 package:
   name: r-plotluck
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5ff02cd67fa218bfefc284d8e28d1f34390ee917b7a26da89a6721e53a91989b
 
 build:
-  number: 6
+  number: 7
   noarch: generic
   rpaths:
     - lib/R/lib/
